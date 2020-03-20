@@ -3,6 +3,7 @@ Welcome to the online-fallregister wiki!
 
 
 ## Meldeinhalte die das RKI benötigt:
+https://www.rki.de/DE/Content/InfAZ/N/Neuartiges_Coronavirus/Empfehlung_Meldung.html
 
 ### Zur betroffenen Person	
 Name, Vorname, Geschlecht, Geburtsdatum
