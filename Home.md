@@ -13,5 +13,7 @@ Tag der Erkrankung, Tag der Diagnose, gegebenenfalls Tag des Todes und wahrschei
 wahrscheinliche Infektionsquelle, einschließlich der zugrunde liegenden Tatsachen
 Ort, an dem die Infektion wahrscheinlich erworben worden ist
 Überweisung, Aufnahme und Entlassung z.B. aus einem Krankenhaus, gegebenenfalls intensivmedizinische Behandlung und deren Dauer
-### Labor	Name, Anschrift und weitere Kontaktdaten (z.B. Telefonnummer, E-Mail-Adresse) der Untersuchungsstelle, die mit der Erregerdiagnostik beauftragt ist
-### Melder	Name, Anschrift und weitere Kontaktdaten (z.B. Telefonnummer, E-Mail-Adresse) des Meldenden
+### Labor	
+Name, Anschrift und weitere Kontaktdaten (z.B. Telefonnummer, E-Mail-Adresse) der Untersuchungsstelle, die mit der Erregerdiagnostik beauftragt ist
+### Melder	
+Name, Anschrift und weitere Kontaktdaten (z.B. Telefonnummer, E-Mail-Adresse) des Meldenden
